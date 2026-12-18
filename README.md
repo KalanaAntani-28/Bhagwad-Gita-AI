@@ -1,6 +1,6 @@
 # Bhagwad Gita AI – Gita Sathi 🕉️
 
-Gita Sathi is a mood- based AI application that provides personalized guidance inspired by the teachings of the Bhagavad Gita.
+Gita Sathi is a mood- aware AI application that provides personalized guidance inspired by the teachings of the Bhagavad Gita.
 
 The application uses Google's Gemini AI to understand the user's emotional state and provide relevant Bhagavad Gita verses, simple explanations, and practical guidance to help users navigate their emotions.
 
